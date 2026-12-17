@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "fe5fddfafeb2ea19018d4a4010704f97f61ff0681d34ddf0499ad37ca547a355",
-      "source": {
-        "revision": "e81b8fa6ac68511eb49556182ece79323c38d50e",
-        "path": "README.md",
-        "sha256": "ec3b8dabc2a912440d5062a6ca5499c893ae03569a1520391e35ec409a0e6348",
-        "authors": [
-          "Henry Wilton"
-        ],
-        "locator": "Kourovka Notebook Problem 21.138, canonical problem record, line 1, statement.text, version 1",
-        "prior_credit": "Henry Wilton recorded this question in the Kourovka Notebook and stated it as Question 0.1 in his paper. He cites earlier versions under various hypotheses. His Theorem D treats infinite one-relator groups."
-      },
       "reading": {
         "en": {
           "statement": "Let $G$ be an infinite finitely presented group. Suppose every subgroup of infinite index in $G$ is free. Must $G$ be free or isomorphic to the fundamental group of a closed aspherical surface?",
@@ -35,7 +23,43 @@
           "title": "若无限的有限呈示群中每个无限指数子群都自由，原群必为自由群或曲面群吗？",
           "value": "若答案为是，就能在无限有限呈示群中，仅凭无限指数子群的结构识别自由群和曲面群。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The torus and Klein bottle are included. The sphere and projective plane have finite fundamental groups. Wilton, Remark 0.3, explains why restricting to finitely generated subgroups misses the obstruction in the Baumslag-Solitar group BS(1,2).",
+        "correspondence": {
+          "conclusion": "Let $G$ be an infinite finitely presented group. Suppose every subgroup of infinite index in $G$ is free. Must $G$ be free or isomorphic to the fundamental group of a closed aspherical surface?",
+          "correspondence": "The two disjuncts express freeness and isomorphism to a closed aspherical surface group. The orientable presentation has one relator, the ordered product of the handle commutators. The nonorientable presentation has one relator, the ordered product of squares. The genus bounds select precisely the closed aspherical surfaces. Each Nonempty assertion asks for a group isomorphism.",
+          "definitions": "Subgroup.index_eq_zero_iff_infinite identifies index zero in Mathlib with infinitely many cosets. IsFreeGroup permits a basis of any cardinality. PresentedGroup takes the quotient of the free group by the normal closure of its relators.",
+          "hypotheses": "The subgroups need not be finitely generated. A surface group here is the fundamental group of a connected closed aspherical surface. This includes orientable genus $g\\ge 1$ and nonorientable genus $k\\ge 2$.",
+          "reviewer": "site-review-DMfcoBIQRILTXDU82qV9MeuCQEa9C1k9HyV01HawL2I",
+          "scope": "The ambient group has a finite presentation with any finite number of relators. The subgroups range over all subgroups, including those with no finite generating set.",
+          "source_statement": "Let G be an infinite finitely presented group such that every subgroup of infinite index is free. Must G be isomorphic to either a free group or a surface group?"
+        },
+        "dependencies": "Mathlib finite presentations, subgroup index, free group bases and presentations by relators. The two families of surface presentations use the classification of closed surfaces.",
+        "domains": "All infinite finitely presented groups, and all their subgroups without any rank bound.",
+        "evidence": {
+          "audit_sha256": "2e85db7c398daeab6d1bc4d6c52fa92459638d76771c50b0d58195555ddbe403",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9e43a2db08cfffe2f72e172827961ab2fe775bc2d39e4d10dd5652ecaa7ba936"
+        },
+        "nonvacuity": "The infinite cyclic group is finitely presented. Its only subgroup of infinite index is trivial and hence free. The fundamental group of the torus also meets the hypotheses and is not free.",
+        "preparer": "site-publication-e81b8fa6ac68511eb49556182ece79323c38d50e",
+        "reviewer": "site-review-DMfcoBIQRILTXDU82qV9MeuCQEa9C1k9HyV01HawL2I",
+        "source_sha256": "ec3b8dabc2a912440d5062a6ca5499c893ae03569a1520391e35ec409a0e6348",
+        "target_digest": "fe5fddfafeb2ea19018d4a4010704f97f61ff0681d34ddf0499ad37ca547a355"
+      },
+      "source": {
+        "authors": [
+          "Henry Wilton"
+        ],
+        "locator": "Kourovka Notebook Problem 21.138, canonical problem record, line 1, statement.text, version 1",
+        "path": "README.md",
+        "prior_credit": "Henry Wilton recorded this question in the Kourovka Notebook and stated it as Question 0.1 in his paper. He cites earlier versions under various hypotheses. His Theorem D treats infinite one-relator groups.",
+        "revision": "e81b8fa6ac68511eb49556182ece79323c38d50e",
+        "sha256": "ec3b8dabc2a912440d5062a6ca5499c893ae03569a1520391e35ec409a0e6348"
+      },
+      "state": "ready",
+      "target_digest": "fe5fddfafeb2ea19018d4a4010704f97f61ff0681d34ddf0499ad37ca547a355"
     }
   }
 }
