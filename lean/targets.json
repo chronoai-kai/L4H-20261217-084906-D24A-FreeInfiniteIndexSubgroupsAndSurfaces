@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-084906-D24A-FreeInfiniteIndexSubgroupsAndSurfaces",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "fe5fddfafeb2ea19018d4a4010704f97f61ff0681d34ddf0499ad37ca547a355",
+      "source": {
+        "revision": "e81b8fa6ac68511eb49556182ece79323c38d50e",
+        "path": "README.md",
+        "sha256": "ec3b8dabc2a912440d5062a6ca5499c893ae03569a1520391e35ec409a0e6348",
+        "authors": [
+          "Henry Wilton"
+        ],
+        "locator": "Kourovka Notebook Problem 21.138, canonical problem record, line 1, statement.text, version 1",
+        "prior_credit": "Henry Wilton recorded this question in the Kourovka Notebook and stated it as Question 0.1 in his paper. He cites earlier versions under various hypotheses. His Theorem D treats infinite one-relator groups."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be an infinite finitely presented group. Suppose every subgroup of infinite index in $G$ is free. Must $G$ be free or isomorphic to the fundamental group of a closed aspherical surface?",
+          "title": "Must an infinite finitely presented group with all infinite-index subgroups free be free or a surface group?",
+          "value": "A positive answer would characterize free and surface groups among infinite finitely presented groups by the structure of their subgroups of infinite index."
+        },
+        "zh": {
+          "statement": "设 $G$ 是无限的有限呈示群。若 $G$ 的每个无限指数子群都是自由群，能否断定 $G$ 是自由群，或同构于某个万有覆盖空间可缩的连通闭曲面的基本群？",
+          "title": "若无限的有限呈示群中每个无限指数子群都自由，原群必为自由群或曲面群吗？",
+          "value": "若答案为是，就能在无限有限呈示群中，仅凭无限指数子群的结构识别自由群和曲面群。"
+        }
+      }
+    }
+  }
 }
