@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "即使有限群有有限呈示也不进入本题范围。",
+      "clause": "group",
+      "conclusion": "后面的分类结论针对同一个给定的群。",
+      "definitions": "有限呈示同时限制生成元和定义关系的个数。",
+      "dependencies": "有限呈示类型类用有限秩自由群的商描述。",
+      "hypotheses": "无限和有限呈示是两个同时施加的条件。",
+      "nonvacuity": "无限循环群有一个生成元和空关系集的呈示。",
+      "quantifiers": "任取具有群结构的类型，要求底层集合无限。",
+      "scope_and_credit": "原题没有要求单关系呈示或双曲性。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "全群自身指数为一，不会直接假定全群自由。",
+      "clause": "subgroups",
+      "conclusion": "符合指数要求的每个子群都必须是自由群。",
+      "definitions": "指数是陪集空间的自然数基数，无限时取零。",
+      "dependencies": "利用非空有限类型的基数为正验证了零指数判据。",
+      "hypotheses": "陪集空间非空，因此零值确实排除了有限指数。",
+      "nonvacuity": "无限循环群的平凡子群具有无限指数且自由。",
+      "quantifiers": "遍历全部子群，包含不具有有限生成集的情形。",
+      "scope_and_credit": "原文没有限制为有限生成或正规子群。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "秩一的自由群符合条件，零秩被无限性排除。",
+      "clause": "free",
+      "conclusion": "只需满足此分支就足以得到析取结论。",
+      "definitions": "自由群谓词表示存在满足自由性质的一组基。",
+      "dependencies": "自由群的基诱导和标准自由群的同构。",
+      "hypotheses": "无须提前选定基或对自由秩额外设界。",
+      "nonvacuity": "无限循环群给出该分支成立的具体实例。",
+      "quantifiers": "第一分支作用在题首固定的整个群上。",
+      "scope_and_credit": "此处的自由性是结论之一，不能从全群指数直接套用。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "包含环面与克莱因瓶两种欧拉示性数为零的情形。",
+      "clause": "surface",
+      "conclusion": "存在乘法等价给出与相应标准呈示群的同构。",
+      "definitions": "可定向取成对生成元的交换子之积，不可定向取平方之积。",
+      "dependencies": "使用闭曲面分类与基本群的标准单关系呈示。",
+      "hypotheses": "前者亏格至少一，后者至少二，排除球面与实射影平面。",
+      "nonvacuity": "环面呈示将两个生成元的交换子置为单位元。",
+      "quantifiers": "第二分支分别存在可定向或不可定向的合法亏格。",
+      "scope_and_credit": "按原作者第一页的闭非球面型曲面定义覆盖两种定向性。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9e43a2db08cfffe2f72e172827961ab2fe775bc2d39e4d10dd5652ecaa7ba936",
+  "repository": "lean4human/L4H-20261217-084906-D24A-FreeInfiniteIndexSubgroupsAndSurfaces",
+  "reviewer_operation": "site-review-DMfcoBIQRILTXDU82qV9MeuCQEa9C1k9HyV01HawL2I",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "原题要求无限的有限呈示群，其每个无限指数子群都自由，不要求子群有限生成。结论的第一支直接给出自由性，第二支用两类闭曲面基本群的标准呈示和乘法同构表达，包含两种定向性的全部合法亏格。",
+  "source_digest": "ec3b8dabc2a912440d5062a6ca5499c893ae03569a1520391e35ec409a0e6348",
+  "target_id": "proposition"
+}
