@@ -7,3 +7,11 @@ A nonidentity torsion element would generate a finite cyclic subgroup. In an inf
 In a free product, each factor embeds. Since the ambient group is torsion-free, a nontrivial factor is infinite. For a given factor, the projection onto any other factor kills the given factor and maps onto an infinite group. The kernel therefore has infinite index, as does the factor it contains. All factors are consequently free, and Mathlib’s free-product theorem makes the ambient group free.
 
 Use Lean 4.35.0 and Mathlib commit `56a005855ea17e0b0958f73ec801ae140b0a1679`. Put this directory and the built dependency libraries on `LEAN_PATH`. From here, compile the frozen target with `lean --trust=0 -DwarningAsError=true -o Target.olean ../../lean/targets/proposition/Target.lean` and then run `lean --trust=0 -DwarningAsError=true FreeProductReduction.lean`. All three declarations depend on `propext`, `Classical.choice` and `Quot.sound`. The original research files are available under CC BY 4.0. [License](https://creativecommons.org/licenses/by/4.0/)
+
+## Integer characters of the frozen surface groups
+
+Lean verifies that every group satisfying the frozen `surfaceGroup` predicate admits a surjective homomorphism to the infinite cyclic group. For the orientable presentation all generators can be sent to 1 in additive integer notation. Each commutator then vanishes. For the nonorientable presentation send the first two generators to 1 and −1, and all others to zero. The sum of the doubled generator values vanishes, so the map respects the relation. In both cases one generator maps to 1, proving surjectivity.
+
+This checks the surface exclusion in AlyciaBHZ’s central-quotient argument, including orientable genus one and nonorientable genus two. The cocycle existence and the general Wilton question remain open. [Central-quotient argument](https://github.com/lean4human/L4H-20261217-084906-D24A-FreeInfiniteIndexSubgroupsAndSurfaces/issues/2#issuecomment-7877351737)
+
+Lean 4.35.0 checked `SurfaceCharacters.lean` against the frozen target with pinned Mathlib, trust level zero and warnings treated as errors. Original code and explanation are offered under CC BY 4.0.
