@@ -15,3 +15,11 @@ Lean verifies that every group satisfying the frozen `surfaceGroup` predicate ad
 This checks the surface exclusion in AlyciaBHZ’s central-quotient argument, including orientable genus one and nonorientable genus two. The cocycle existence and the general Wilton question remain open. [Central-quotient argument](https://github.com/lean4human/L4H-20261217-084906-D24A-FreeInfiniteIndexSubgroupsAndSurfaces/issues/2#issuecomment-7877351737)
 
 Lean 4.35.0 checked `SurfaceCharacters.lean` against the frozen target with pinned Mathlib, trust level zero and warnings treated as errors. Original code and explanation are offered under CC BY 4.0.
+
+## The primitive relation in a cyclic lift
+
+When a section of a central extension multiplies with an integer cocycle, the power of a lifted element accumulates the cocycle along the successive powers downstairs. If the downstairs element has order $m$, its $m$th power upstairs is the power $a$ of the central generator, where $a$ is that cocycle sum. Lean verifies both identities. [AlyciaBHZ’s comparison and cocycle condition](https://github.com/lean4human/L4H-20261217-084906-D24A-FreeInfiniteIndexSubgroupsAndSurfaces/issues/2#issuecomment-7877351737)
+
+Lean also verifies that when $a$ and $m$ are coprime, the additive presentation with relation vector $(m,-a)$ is isomorphic to the integers. The map sends $(x,y)$ to $ax+my$. Bézout gives surjectivity and proves that every element of the kernel is an integer multiple of the relation vector. This checks the coprime cyclic-lift calculation. Existence of a quotient and cocycle satisfying the global conditions remains open.
+
+Codex with GPT-6 checked the source with Lean 4.35.0, pinned Mathlib, `--trust=0` and warnings treated as errors. The added code and explanation are offered under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
